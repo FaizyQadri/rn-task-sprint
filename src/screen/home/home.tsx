@@ -6,15 +6,30 @@ import {
   TouchableOpacity,
   View,
 } from 'react-native';
-import React from 'react';
+import React, {useState} from 'react';
 import Header from '../../components/header/header';
 import UserSwitch from '../../assets/svg/user-switch';
 import UserQuestion from '../../assets/svg/user-question';
 import Search from '../../assets/svg/search';
 import FastImage from 'react-native-fast-image';
 import SearchModal from '../../components/serach-modal/search-modal';
+import AskQuestionModal from '../../components/ask-question-modal/ask-question-modal';
+import ShareModal from '../../components/share-modal/share-modal';
 
 const Home = () => {
+  const [showSearch, setShowSearch] = useState(false);
+  const [showAskQuestion, setShowAskQuestion] = useState(false);
+  const [showShare,setSetShowShare] =useState(false);
+  const onCloseSearch = () => setShowSearch(false);
+  const onShowSearch = () => setShowSearch(true);
+  const backdrop = () => setShowSearch(false);
+
+  const showAskModal = () => setShowAskQuestion(true);
+  const hideAskModal = () => setShowAskQuestion(false);
+
+  const showShareModal = () => setSetShowShare(true);
+  const hideShareModal = () => setSetShowShare(false);
+
   return (
     <View style={styles.root}>
       <Header />
@@ -25,16 +40,16 @@ const Home = () => {
         keyboardDismissMode="interactive">
         <View style={styles.dataContainer}>
           <View style={styles.actionBtnConatiner}>
-            <TouchableOpacity style={styles.shareAskBtn}>
+            <TouchableOpacity onPress={showShareModal} style={styles.shareAskBtn}>
               <Text style={styles.textShare}>Share Your Experience</Text>
               <UserSwitch width={20.76} height={20.76} />
             </TouchableOpacity>
-            <TouchableOpacity style={styles.shareAskBtn}>
+            <TouchableOpacity onPress={showAskModal} style={styles.shareAskBtn}>
               <Text style={styles.textShare}>Ask A Question</Text>
               <UserQuestion width={20} height={20} />
             </TouchableOpacity>
           </View>
-          <TouchableOpacity style={styles.searchWrapper}>
+          <TouchableOpacity onPress={onShowSearch} style={styles.searchWrapper}>
             <Text style={styles.serachany}>{'Search anything...'}</Text>
             <View style={styles.iconWrapper}>
               <Search />
@@ -101,11 +116,28 @@ const Home = () => {
           </View>
         </View>
       </ScrollView>
-      {
+      {showSearch && (
         <SearchModal
-        isVisible
+          isVisible={showSearch}
+          onBackDropPress={() => setShowSearch(false)}
+          onClose={onCloseSearch}
+          onCancelButton={onCloseSearch}
         />
-      }
+      )}
+      {showAskQuestion && (
+        <AskQuestionModal
+          isVisible={showAskQuestion}
+          onClose={hideAskModal}
+          onBackDropPress={hideAskModal}
+        />
+      )}
+      {showShare && (
+        <ShareModal
+          isVisible={showShare}
+          onClose={hideShareModal}
+          onBackDropPress={hideShareModal}
+        />
+      )}
     </View>
   );
 };
@@ -174,12 +206,12 @@ const styles = StyleSheet.create({
     padding: 15,
   },
   banner: {
-    width: '100%', 
-    height: 128.94, 
+    width: '100%',
+    height: 128.94,
     backgroundColor: '#f0f0f0',
-    borderRadius: 12, 
-    overflow: 'hidden', 
-    marginTop:20,
+    borderRadius: 12,
+    overflow: 'hidden',
+    marginTop: 20,
   },
   footerWrapper: {
     backgroundColor: '#232323',

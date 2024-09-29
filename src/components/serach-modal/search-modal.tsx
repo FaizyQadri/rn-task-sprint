@@ -6,10 +6,11 @@ import {
   TouchableOpacity,
   View,
 } from 'react-native';
-import React from 'react';
+import React, {useState} from 'react';
 import Modal from 'react-native-modal';
 import DownArrow from '../../assets/svg/down-arrow';
 import CloseSign from '../../assets/svg/close-sign';
+import DropdownModal from '../dropdown-modal/dropdown-modal';
 
 interface SearchModalProps {
   onClose?: () => void;
@@ -23,9 +24,24 @@ interface SearchModalProps {
 
 const SearchModal = (props: SearchModalProps) => {
   const {isVisible, onClose, onBackDropPress} = props;
+  const [showDrop, setShowDrop] = useState(false);
+  const onShowDrop = () => setShowDrop(true);
+  const onCloseDrop = () => setShowDrop(false);
+  const [selectedClass, setSelectedClass] = useState('');
+
+  const handleClassSelection = (selectedValue: string) => {
+    setSelectedClass(selectedValue);
+    // setShowDrop(false); // Close dropdown after selection
+  };
+
+  const handleBackdropPress = () => {
+    onBackDropPress&& onBackDropPress();
+   onClose && onClose();
+  };
+
   return (
     <Modal
-      pointerEvents={isVisible ? 'auto' : 'none'}
+      // pointerEvents={isVisible ? 'auto' : 'none'}
       backdropOpacity={0.3}
       useNativeDriver
       useNativeDriverForBackdrop
@@ -33,16 +49,17 @@ const SearchModal = (props: SearchModalProps) => {
       animationOut={'zoomOut'}
       style={[styles.root]}
       onBackButtonPress={onClose}
-      onBackdropPress={onBackDropPress}
-      hardwareAccelerated
+      // onBackdropPress={handleBackdropPress}
       onDismiss={onClose}
       isVisible={isVisible}>
       <View style={styles.dialogueBox}>
         <View style={styles.row}>
           <Text style={styles.search}>Search</Text>
-          <Pressable onPress={onClose} android_ripple={{color:"#232323"}} style={styles.closeBtn}>
-          <CloseSign width={22} height={22} />
-
+          <Pressable
+            onPress={onClose}
+            android_ripple={{color: '#232323'}}
+            style={styles.closeBtn}>
+            <CloseSign width={22} height={22} />
           </Pressable>
         </View>
 
@@ -67,8 +84,13 @@ const SearchModal = (props: SearchModalProps) => {
           maxLength={40}
         />
 
-        <TouchableOpacity style={[styles.input, styles.row]}>
-          <Text style={styles.class}>Class</Text>
+        <TouchableOpacity
+          onPress={onShowDrop}
+          style={[styles.input, styles.row]}>
+          <Text
+            style={[styles.class, selectedClass.length > 0 && styles.selected]}>
+            {selectedClass.length > 0 ? selectedClass : 'Class'}
+          </Text>
           <DownArrow />
         </TouchableOpacity>
 
@@ -78,6 +100,15 @@ const SearchModal = (props: SearchModalProps) => {
           </TouchableOpacity>
         </View>
       </View>
+      {showDrop && (
+        <DropdownModal
+          isVisible={showDrop}
+          onClose={onCloseDrop}
+          onBackDropPress={onCloseDrop}
+          onSelect={handleClassSelection}
+          selectedValue={selectedClass}
+        />
+      )}
     </Modal>
   );
 };
@@ -151,7 +182,11 @@ const styles = StyleSheet.create({
     fontFamily: 'PlusJakartaSans-Bold',
     paddingBottom: 20,
   },
-  closeBtn:{
-    top:-10
-  }
+  closeBtn: {
+    top: -10,
+  },
+  selected: {
+    color: '#232323',
+    fontFamily: 'PlusJakartaSans-Bold',
+  },
 });

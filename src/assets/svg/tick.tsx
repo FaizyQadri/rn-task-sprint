@@ -1,0 +1,14 @@
+import * as React from 'react';
+import Svg, {Path} from 'react-native-svg';
+const Tick = (props: any) => (
+  <Svg
+    width={15}
+    height={15}
+    viewBox="0 0 15 15"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+    {...props}>
+    <Path d="M1 7L5.5 11.5L14 3" stroke="white" strokeLinecap="square" />
+  </Svg>
+);
+export default Tick;
