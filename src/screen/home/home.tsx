@@ -15,11 +15,12 @@ import FastImage from 'react-native-fast-image';
 import SearchModal from '../../components/serach-modal/search-modal';
 import AskQuestionModal from '../../components/ask-question-modal/ask-question-modal';
 import ShareModal from '../../components/share-modal/share-modal';
+import PostCard from '../../components/post-card/post-card';
 
 const Home = () => {
   const [showSearch, setShowSearch] = useState(false);
   const [showAskQuestion, setShowAskQuestion] = useState(false);
-  const [showShare,setSetShowShare] =useState(false);
+  const [showShare, setSetShowShare] = useState(false);
   const onCloseSearch = () => setShowSearch(false);
   const onShowSearch = () => setShowSearch(true);
   const backdrop = () => setShowSearch(false);
@@ -40,7 +41,9 @@ const Home = () => {
         keyboardDismissMode="interactive">
         <View style={styles.dataContainer}>
           <View style={styles.actionBtnConatiner}>
-            <TouchableOpacity onPress={showShareModal} style={styles.shareAskBtn}>
+            <TouchableOpacity
+              onPress={showShareModal}
+              style={styles.shareAskBtn}>
               <Text style={styles.textShare}>Share Your Experience</Text>
               <UserSwitch width={20.76} height={20.76} />
             </TouchableOpacity>
@@ -60,37 +63,19 @@ const Home = () => {
               defaultSource={require('../../assets/images/qatar.png')}
               source={require('../../assets/images/qatar.png')}
               resizeMode={FastImage.resizeMode.cover}
-              style={{
-                width: '100%',
-                height: '100%',
-                borderRadius: 12,
-              }}
+              style={styles.bannerImg}
               role="banner"
             />
           </View>
-          {/* {[1, 2, 3, 4].map(item => {
-            return (
-              <View
-                style={{
-                  height: 236,
-                  width: '100%',
-                  backgroundColor: '#ffffff',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  marginVertical: 20,
-                  borderRadius: 16,
-                }}>
-                <Text
-                  style={{
-                    color: '#232323',
-                    fontFamily: 'PlusJakartaSans-ExtraBold',
-                    fontSize: 25,
-                  }}>
-                  {'ADS'}
-                </Text>
-              </View>
-            );
-          })} */}
+          <PostCard />
+          <View style={styles.addWrapper}>
+            <Text style={styles.addText}>{'ADS'}</Text>
+          </View>
+          <PostCard />
+
+          <View style={styles.addWrapper}>
+            <Text style={styles.addText}>{'ADS'}</Text>
+          </View>
         </View>
         <View style={styles.footerWrapper}>
           <View style={styles.first}>
@@ -119,7 +104,7 @@ const Home = () => {
       {showSearch && (
         <SearchModal
           isVisible={showSearch}
-          onBackDropPress={() => setShowSearch(false)}
+          onBackDropPress={backdrop}
           onClose={onCloseSearch}
           onCancelButton={onCloseSearch}
         />
@@ -213,6 +198,11 @@ const styles = StyleSheet.create({
     overflow: 'hidden',
     marginTop: 20,
   },
+  bannerImg: {
+    width: '100%',
+    height: '100%',
+    borderRadius: 12,
+  },
   footerWrapper: {
     backgroundColor: '#232323',
     justifyContent: 'flex-end',
@@ -246,5 +236,19 @@ const styles = StyleSheet.create({
     width: '100%',
     paddingTop: 10,
     marginTop: 20,
+  },
+  addWrapper: {
+    height: 236,
+    width: '100%',
+    backgroundColor: '#ffffff',
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginVertical: 30,
+    borderRadius: 16,
+  },
+  addText: {
+    color: '#232323',
+    fontFamily: 'Montserrat-Bold',
+    fontSize: 25,
   },
 });

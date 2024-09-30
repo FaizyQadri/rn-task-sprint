@@ -31,6 +31,34 @@
 		EF302FF756EF49B0AC1BEB16 /* PlusJakartaSans-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C493453E47424866BBE643D9 /* PlusJakartaSans-ExtraBoldItalic.ttf */; };
 		F1DE6CF3F5CF42BA9AF2F8AB /* PlusJakartaSans-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3B33068DE8FE4BB384DF8B59 /* PlusJakartaSans-Light.ttf */; };
 		FCE87C1CE12A4887AD4951AE /* PlusJakartaSans-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 38EA7C7D64454048A1A3A29A /* PlusJakartaSans-MediumItalic.ttf */; };
+		D0B45599A10D4B9DAE5AFEB9 /* Manrope-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C7A0155EC0E04BE980526ED9 /* Manrope-Bold.ttf */; };
+		8082957AA03A456488C30D13 /* Manrope-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FC35E81C39534FC6B043972B /* Manrope-ExtraBold.ttf */; };
+		668465C1310C40CCBC1A4F56 /* Manrope-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3AD341C895434CB1B4A6828D /* Manrope-ExtraLight.ttf */; };
+		CD8C3E8F82464FC79DC41626 /* Manrope-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BFDF76A746D742A5923ED3D6 /* Manrope-Light.ttf */; };
+		F156EF3503C441E18A0DABE3 /* Manrope-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 948BBDE367134FC0AFBCE33A /* Manrope-Medium.ttf */; };
+		DFFF2508270E4146972250CA /* Manrope-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7D1B5F318DB1453896D71EF4 /* Manrope-Regular.ttf */; };
+		2E5FE1B409C24A7D9FEFEB83 /* Manrope-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = DE58D30A937F40DAA52B3E4D /* Manrope-SemiBold.ttf */; };
+		AC09AC46EBFC49ADAB9DD9FE /* Manrope-VariableFont_wght.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 540F3AAFFCAD46609C655854 /* Manrope-VariableFont_wght.ttf */; };
+		96F642C785CE44C6A85E618F /* Montserrat-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6E42828DE14E48C290BBBED3 /* Montserrat-Black.ttf */; };
+		7CF404E70730431B8C505A9B /* Montserrat-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A535745AAA474F3393F0A8AF /* Montserrat-BlackItalic.ttf */; };
+		68242FF4D9694A948CCC015F /* Montserrat-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9BE525BE5F084710A197B5AD /* Montserrat-Bold.ttf */; };
+		106D5DF4FB7B47C885490D8A /* Montserrat-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CCD39546BA0E404FA8C6D6C1 /* Montserrat-BoldItalic.ttf */; };
+		56AF77AD4D8046418482A6D2 /* Montserrat-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6D12B84154654A7BA3249E2E /* Montserrat-ExtraBold.ttf */; };
+		5B9E2B2476264511A0782501 /* Montserrat-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6C70FC76D76541DB967E5477 /* Montserrat-ExtraBoldItalic.ttf */; };
+		92B767A9C97A4077A89F8FF6 /* Montserrat-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E1DD1A163BEA41988770B4EF /* Montserrat-ExtraLight.ttf */; };
+		014FA98329554026953543FF /* Montserrat-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0DC07A7296464C0A9873604C /* Montserrat-ExtraLightItalic.ttf */; };
+		82F779E39B624B679342F04E /* Montserrat-Italic-VariableFont_wght.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1C302ED07D7945EC8B5B25B2 /* Montserrat-Italic-VariableFont_wght.ttf */; };
+		E520A39D6C684B8F84C4C211 /* Montserrat-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 839E5DCA15774E5081E181F1 /* Montserrat-Italic.ttf */; };
+		4254581CEEED449EB795525E /* Montserrat-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5C32D96FC797440FABB364A2 /* Montserrat-Light.ttf */; };
+		A61F3DB5BEE846AA8F254ABA /* Montserrat-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3A53656A24B54F379781913F /* Montserrat-LightItalic.ttf */; };
+		4CD5C49DD1974E2C9B6E09A6 /* Montserrat-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 981C2540DAC04BA887EA422B /* Montserrat-Medium.ttf */; };
+		09E91E39D82B4F08A106810E /* Montserrat-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C5E57CC5849942A89C2CE90B /* Montserrat-MediumItalic.ttf */; };
+		4EE5A4C7CA3443408C05D74D /* Montserrat-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = ECACF99670B6400B9A96D677 /* Montserrat-Regular.ttf */; };
+		C89942A189F14B448A7FEBBA /* Montserrat-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E6B0B0E399DF4C019444CF79 /* Montserrat-SemiBold.ttf */; };
+		15EF323CAF55456CA73586F6 /* Montserrat-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = FC0680F2591647698E9F9361 /* Montserrat-SemiBoldItalic.ttf */; };
+		E0B58A78232D4A5BAE74BDAA /* Montserrat-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1D0E4D21EE664E1A84811704 /* Montserrat-Thin.ttf */; };
+		DD1BF109B53E42E99FD3A246 /* Montserrat-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E6C82F2216A74010AD670AAC /* Montserrat-ThinItalic.ttf */; };
+		BB35FD2EC576450C8BC97F87 /* Montserrat-VariableFont_wght.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7A1D9816E07848C79662AA60 /* Montserrat-VariableFont_wght.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -79,6 +107,34 @@
 		C493453E47424866BBE643D9 /* PlusJakartaSans-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = undefined; includeInIndex = 0; lastKnownFileType = unknown; name = "PlusJakartaSans-ExtraBoldItalic.ttf"; path = "../assets/fonts/PlusJakartaSans-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
 		F41B771AC76257F551A48010 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = testtask/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		C7A0155EC0E04BE980526ED9 /* Manrope-Bold.ttf */ = {isa = PBXFileReference; name = "Manrope-Bold.ttf"; path = "../assets/fonts/Manrope-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		FC35E81C39534FC6B043972B /* Manrope-ExtraBold.ttf */ = {isa = PBXFileReference; name = "Manrope-ExtraBold.ttf"; path = "../assets/fonts/Manrope-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		3AD341C895434CB1B4A6828D /* Manrope-ExtraLight.ttf */ = {isa = PBXFileReference; name = "Manrope-ExtraLight.ttf"; path = "../assets/fonts/Manrope-ExtraLight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		BFDF76A746D742A5923ED3D6 /* Manrope-Light.ttf */ = {isa = PBXFileReference; name = "Manrope-Light.ttf"; path = "../assets/fonts/Manrope-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		948BBDE367134FC0AFBCE33A /* Manrope-Medium.ttf */ = {isa = PBXFileReference; name = "Manrope-Medium.ttf"; path = "../assets/fonts/Manrope-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		7D1B5F318DB1453896D71EF4 /* Manrope-Regular.ttf */ = {isa = PBXFileReference; name = "Manrope-Regular.ttf"; path = "../assets/fonts/Manrope-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		DE58D30A937F40DAA52B3E4D /* Manrope-SemiBold.ttf */ = {isa = PBXFileReference; name = "Manrope-SemiBold.ttf"; path = "../assets/fonts/Manrope-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		540F3AAFFCAD46609C655854 /* Manrope-VariableFont_wght.ttf */ = {isa = PBXFileReference; name = "Manrope-VariableFont_wght.ttf"; path = "../assets/fonts/Manrope-VariableFont_wght.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		6E42828DE14E48C290BBBED3 /* Montserrat-Black.ttf */ = {isa = PBXFileReference; name = "Montserrat-Black.ttf"; path = "../assets/fonts/Montserrat-Black.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		A535745AAA474F3393F0A8AF /* Montserrat-BlackItalic.ttf */ = {isa = PBXFileReference; name = "Montserrat-BlackItalic.ttf"; path = "../assets/fonts/Montserrat-BlackItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		9BE525BE5F084710A197B5AD /* Montserrat-Bold.ttf */ = {isa = PBXFileReference; name = "Montserrat-Bold.ttf"; path = "../assets/fonts/Montserrat-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		CCD39546BA0E404FA8C6D6C1 /* Montserrat-BoldItalic.ttf */ = {isa = PBXFileReference; name = "Montserrat-BoldItalic.ttf"; path = "../assets/fonts/Montserrat-BoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		6D12B84154654A7BA3249E2E /* Montserrat-ExtraBold.ttf */ = {isa = PBXFileReference; name = "Montserrat-ExtraBold.ttf"; path = "../assets/fonts/Montserrat-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		6C70FC76D76541DB967E5477 /* Montserrat-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; name = "Montserrat-ExtraBoldItalic.ttf"; path = "../assets/fonts/Montserrat-ExtraBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		E1DD1A163BEA41988770B4EF /* Montserrat-ExtraLight.ttf */ = {isa = PBXFileReference; name = "Montserrat-ExtraLight.ttf"; path = "../assets/fonts/Montserrat-ExtraLight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		0DC07A7296464C0A9873604C /* Montserrat-ExtraLightItalic.ttf */ = {isa = PBXFileReference; name = "Montserrat-ExtraLightItalic.ttf"; path = "../assets/fonts/Montserrat-ExtraLightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		1C302ED07D7945EC8B5B25B2 /* Montserrat-Italic-VariableFont_wght.ttf */ = {isa = PBXFileReference; name = "Montserrat-Italic-VariableFont_wght.ttf"; path = "../assets/fonts/Montserrat-Italic-VariableFont_wght.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		839E5DCA15774E5081E181F1 /* Montserrat-Italic.ttf */ = {isa = PBXFileReference; name = "Montserrat-Italic.ttf"; path = "../assets/fonts/Montserrat-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		5C32D96FC797440FABB364A2 /* Montserrat-Light.ttf */ = {isa = PBXFileReference; name = "Montserrat-Light.ttf"; path = "../assets/fonts/Montserrat-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		3A53656A24B54F379781913F /* Montserrat-LightItalic.ttf */ = {isa = PBXFileReference; name = "Montserrat-LightItalic.ttf"; path = "../assets/fonts/Montserrat-LightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		981C2540DAC04BA887EA422B /* Montserrat-Medium.ttf */ = {isa = PBXFileReference; name = "Montserrat-Medium.ttf"; path = "../assets/fonts/Montserrat-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		C5E57CC5849942A89C2CE90B /* Montserrat-MediumItalic.ttf */ = {isa = PBXFileReference; name = "Montserrat-MediumItalic.ttf"; path = "../assets/fonts/Montserrat-MediumItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		ECACF99670B6400B9A96D677 /* Montserrat-Regular.ttf */ = {isa = PBXFileReference; name = "Montserrat-Regular.ttf"; path = "../assets/fonts/Montserrat-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		E6B0B0E399DF4C019444CF79 /* Montserrat-SemiBold.ttf */ = {isa = PBXFileReference; name = "Montserrat-SemiBold.ttf"; path = "../assets/fonts/Montserrat-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		FC0680F2591647698E9F9361 /* Montserrat-SemiBoldItalic.ttf */ = {isa = PBXFileReference; name = "Montserrat-SemiBoldItalic.ttf"; path = "../assets/fonts/Montserrat-SemiBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		1D0E4D21EE664E1A84811704 /* Montserrat-Thin.ttf */ = {isa = PBXFileReference; name = "Montserrat-Thin.ttf"; path = "../assets/fonts/Montserrat-Thin.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		E6C82F2216A74010AD670AAC /* Montserrat-ThinItalic.ttf */ = {isa = PBXFileReference; name = "Montserrat-ThinItalic.ttf"; path = "../assets/fonts/Montserrat-ThinItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		7A1D9816E07848C79662AA60 /* Montserrat-VariableFont_wght.ttf */ = {isa = PBXFileReference; name = "Montserrat-VariableFont_wght.ttf"; path = "../assets/fonts/Montserrat-VariableFont_wght.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -205,6 +261,34 @@
 				19BB008EC8494BEC87BAECAF /* PlusJakartaSans-Regular.ttf */,
 				57B1D444D0E4474182807438 /* PlusJakartaSans-SemiBold.ttf */,
 				BC536062542149E0B9EA2C8D /* PlusJakartaSans-SemiBoldItalic.ttf */,
+				C7A0155EC0E04BE980526ED9 /* Manrope-Bold.ttf */,
+				FC35E81C39534FC6B043972B /* Manrope-ExtraBold.ttf */,
+				3AD341C895434CB1B4A6828D /* Manrope-ExtraLight.ttf */,
+				BFDF76A746D742A5923ED3D6 /* Manrope-Light.ttf */,
+				948BBDE367134FC0AFBCE33A /* Manrope-Medium.ttf */,
+				7D1B5F318DB1453896D71EF4 /* Manrope-Regular.ttf */,
+				DE58D30A937F40DAA52B3E4D /* Manrope-SemiBold.ttf */,
+				540F3AAFFCAD46609C655854 /* Manrope-VariableFont_wght.ttf */,
+				6E42828DE14E48C290BBBED3 /* Montserrat-Black.ttf */,
+				A535745AAA474F3393F0A8AF /* Montserrat-BlackItalic.ttf */,
+				9BE525BE5F084710A197B5AD /* Montserrat-Bold.ttf */,
+				CCD39546BA0E404FA8C6D6C1 /* Montserrat-BoldItalic.ttf */,
+				6D12B84154654A7BA3249E2E /* Montserrat-ExtraBold.ttf */,
+				6C70FC76D76541DB967E5477 /* Montserrat-ExtraBoldItalic.ttf */,
+				E1DD1A163BEA41988770B4EF /* Montserrat-ExtraLight.ttf */,
+				0DC07A7296464C0A9873604C /* Montserrat-ExtraLightItalic.ttf */,
+				1C302ED07D7945EC8B5B25B2 /* Montserrat-Italic-VariableFont_wght.ttf */,
+				839E5DCA15774E5081E181F1 /* Montserrat-Italic.ttf */,
+				5C32D96FC797440FABB364A2 /* Montserrat-Light.ttf */,
+				3A53656A24B54F379781913F /* Montserrat-LightItalic.ttf */,
+				981C2540DAC04BA887EA422B /* Montserrat-Medium.ttf */,
+				C5E57CC5849942A89C2CE90B /* Montserrat-MediumItalic.ttf */,
+				ECACF99670B6400B9A96D677 /* Montserrat-Regular.ttf */,
+				E6B0B0E399DF4C019444CF79 /* Montserrat-SemiBold.ttf */,
+				FC0680F2591647698E9F9361 /* Montserrat-SemiBoldItalic.ttf */,
+				1D0E4D21EE664E1A84811704 /* Montserrat-Thin.ttf */,
+				E6C82F2216A74010AD670AAC /* Montserrat-ThinItalic.ttf */,
+				7A1D9816E07848C79662AA60 /* Montserrat-VariableFont_wght.ttf */,
 			);
 			name = Resources;
 			path = "";
@@ -322,6 +406,34 @@
 				4A998AEA58C24E2999E3EA8C /* PlusJakartaSans-Regular.ttf in Resources */,
 				7BCB832EFDEA4B46946F8491 /* PlusJakartaSans-SemiBold.ttf in Resources */,
 				5D19D8B4C90843EBB584C280 /* PlusJakartaSans-SemiBoldItalic.ttf in Resources */,
+				D0B45599A10D4B9DAE5AFEB9 /* Manrope-Bold.ttf in Resources */,
+				8082957AA03A456488C30D13 /* Manrope-ExtraBold.ttf in Resources */,
+				668465C1310C40CCBC1A4F56 /* Manrope-ExtraLight.ttf in Resources */,
+				CD8C3E8F82464FC79DC41626 /* Manrope-Light.ttf in Resources */,
+				F156EF3503C441E18A0DABE3 /* Manrope-Medium.ttf in Resources */,
+				DFFF2508270E4146972250CA /* Manrope-Regular.ttf in Resources */,
+				2E5FE1B409C24A7D9FEFEB83 /* Manrope-SemiBold.ttf in Resources */,
+				AC09AC46EBFC49ADAB9DD9FE /* Manrope-VariableFont_wght.ttf in Resources */,
+				96F642C785CE44C6A85E618F /* Montserrat-Black.ttf in Resources */,
+				7CF404E70730431B8C505A9B /* Montserrat-BlackItalic.ttf in Resources */,
+				68242FF4D9694A948CCC015F /* Montserrat-Bold.ttf in Resources */,
+				106D5DF4FB7B47C885490D8A /* Montserrat-BoldItalic.ttf in Resources */,
+				56AF77AD4D8046418482A6D2 /* Montserrat-ExtraBold.ttf in Resources */,
+				5B9E2B2476264511A0782501 /* Montserrat-ExtraBoldItalic.ttf in Resources */,
+				92B767A9C97A4077A89F8FF6 /* Montserrat-ExtraLight.ttf in Resources */,
+				014FA98329554026953543FF /* Montserrat-ExtraLightItalic.ttf in Resources */,
+				82F779E39B624B679342F04E /* Montserrat-Italic-VariableFont_wght.ttf in Resources */,
+				E520A39D6C684B8F84C4C211 /* Montserrat-Italic.ttf in Resources */,
+				4254581CEEED449EB795525E /* Montserrat-Light.ttf in Resources */,
+				A61F3DB5BEE846AA8F254ABA /* Montserrat-LightItalic.ttf in Resources */,
+				4CD5C49DD1974E2C9B6E09A6 /* Montserrat-Medium.ttf in Resources */,
+				09E91E39D82B4F08A106810E /* Montserrat-MediumItalic.ttf in Resources */,
+				4EE5A4C7CA3443408C05D74D /* Montserrat-Regular.ttf in Resources */,
+				C89942A189F14B448A7FEBBA /* Montserrat-SemiBold.ttf in Resources */,
+				15EF323CAF55456CA73586F6 /* Montserrat-SemiBoldItalic.ttf in Resources */,
+				E0B58A78232D4A5BAE74BDAA /* Montserrat-Thin.ttf in Resources */,
+				DD1BF109B53E42E99FD3A246 /* Montserrat-ThinItalic.ttf in Resources */,
+				BB35FD2EC576450C8BC97F87 /* Montserrat-VariableFont_wght.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

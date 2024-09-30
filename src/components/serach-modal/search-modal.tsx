@@ -34,10 +34,7 @@ const SearchModal = (props: SearchModalProps) => {
     // setShowDrop(false); // Close dropdown after selection
   };
 
-  const handleBackdropPress = () => {
-    onBackDropPress&& onBackDropPress();
-   onClose && onClose();
-  };
+
 
   return (
     <Modal
@@ -49,7 +46,7 @@ const SearchModal = (props: SearchModalProps) => {
       animationOut={'zoomOut'}
       style={[styles.root]}
       onBackButtonPress={onClose}
-      // onBackdropPress={handleBackdropPress}
+      onBackdropPress={onBackDropPress}
       onDismiss={onClose}
       isVisible={isVisible}>
       <View style={styles.dialogueBox}>

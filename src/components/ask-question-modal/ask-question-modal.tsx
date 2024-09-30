@@ -56,21 +56,26 @@ const AskQuestionModal = gestureHandlerRootHOC(
       }),
     ).current;
 
-
     // Keyboard event listeners
-  useEffect(() => {
-    const keyboardDidShowListener = Keyboard.addListener('keyboardDidShow', () => {
-      // Optionally adjust height when keyboard opens
-    });
-    const keyboardDidHideListener = Keyboard.addListener('keyboardDidHide', () => {
-      // Optionally reset or adjust height when keyboard closes
-    });
+    useEffect(() => {
+      const keyboardDidShowListener = Keyboard.addListener(
+        'keyboardDidShow',
+        () => {
+          // Optionally adjust height when keyboard opens
+        },
+      );
+      const keyboardDidHideListener = Keyboard.addListener(
+        'keyboardDidHide',
+        () => {
+          // Optionally reset or adjust height when keyboard closes
+        },
+      );
 
-    return () => {
-      keyboardDidShowListener.remove();
-      keyboardDidHideListener.remove();
-    };
-  }, []);
+      return () => {
+        keyboardDidShowListener.remove();
+        keyboardDidHideListener.remove();
+      };
+    }, []);
 
     return (
       <Modal
@@ -110,26 +115,28 @@ const AskQuestionModal = gestureHandlerRootHOC(
           </Animated.View>
           <View
             style={styles.inputWrapper}
-            {...panResponder.panHandlers}
-            >
+            // {...panResponder.panHandlers}
+          >
             <TextInput
               style={[styles.textInput, {height: inputHeight}]}
               multiline
               placeholder="Write your massage "
               placeholderTextColor={'#A5A3A9'}
-              {...panResponder.panHandlers}
+              // {...panResponder.panHandlers}
             />
-           
-              <Corner  style={{
-                right:'-93%',
-                marginBottom:10,
-              }} />
+
+            <Corner
+              style={{
+                right: '-93%',
+                marginBottom: 10,
+              }}
+            />
           </View>
           <View style={styles.btnContainer}>
-          <TouchableOpacity style={styles.submitBtn}>
-            <Text style={styles.submit}>Submit</Text>
-          </TouchableOpacity>
-        </View>
+            <TouchableOpacity style={styles.submitBtn}>
+              <Text style={styles.submit}>Submit</Text>
+            </TouchableOpacity>
+          </View>
         </Animated.View>
       </Modal>
     );
@@ -205,20 +212,20 @@ const styles = StyleSheet.create({
     textDecorationColor: '#364AFF',
   },
   textInput: {
-    textAlignVertical: 'top', 
+    textAlignVertical: 'top',
     fontFamily: 'PlusJakartaSans-Regular',
     fontSize: 14,
-    color:"#232323",
-    marginHorizontal:10,
-    marginTop:10,
-    padding:10
+    color: '#232323',
+    marginHorizontal: 10,
+    marginTop: 10,
+    padding: 10,
   },
   resizeHandle: {
     height: 20,
     backgroundColor: '#ccc',
     alignItems: 'center',
     justifyContent: 'center',
-    marginTop: -10, 
+    marginTop: -10,
     borderBottomLeftRadius: 8,
     borderBottomRightRadius: 8,
   },
@@ -228,7 +235,7 @@ const styles = StyleSheet.create({
     borderRadius: 8,
   },
   corner: {
-alignItems:"flex-end"
+    alignItems: 'flex-end',
   },
   submitBtn: {
     backgroundColor: '#232323',
@@ -248,6 +255,6 @@ alignItems:"flex-end"
     flexDirection: 'row',
     justifyContent: 'center',
     alignItems: 'center',
-    marginTop:20
+    marginTop: 20,
   },
 });
